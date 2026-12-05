@@ -1144,6 +1144,7 @@ name = "mpz-ot-core"
 version = "0.1.0-beta.1"
 dependencies = [
  "aes",
+ "bincode",
  "blake3",
  "cfg-if",
  "cipher",

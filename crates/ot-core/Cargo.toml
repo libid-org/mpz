@@ -44,6 +44,7 @@ tokio = { workspace = true, features = ["sync"] }
 zerocopy = { workspace = true, features = ["derive"] }
 
 [dev-dependencies]
+bincode.workspace = true
 rstest.workspace = true
 criterion.workspace = true
 pretty_assertions.workspace = true
