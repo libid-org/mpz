@@ -18,6 +18,7 @@ pub mod kos;
 pub mod ot;
 pub mod rcot;
 pub mod rot;
+pub mod softspoken;
 #[cfg(any(test, feature = "test-utils"))]
 pub mod test;
 
